@@ -1,0 +1,9 @@
+pandas
+datasets
+transformers
+evaluate
+sacrebleu
+torch
+numpy<2
+sentencepiece
+protobuf

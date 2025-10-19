@@ -1,0 +1,4 @@
+*.zip
+streamlit/Data/*
+!streamlit/Data/.gitkeep
+streamlit/Rule-Based/results

@@ -1,0 +1,16 @@
+pandas
+datasets
+transformers
+evaluate
+sacrebleu
+torch
+numpy<2
+sentencepiece
+protobuf
+#spacy>=3.0.0
+tqdm>=4.62.0
+langdetect>=1.0.9
+python-dateutil>=2.8.2
+anthropic
+streamlit>=1.28.0
+spacy>=3.7.0
